@@ -1,11 +1,19 @@
 <script setup>
-import { useRoute, RouterView } from 'vue-router';
+import { useRoute, useRouter, RouterView } from 'vue-router';
 import products from '../data/products.json';
 
 const route = useRoute();
-const product = products.find(
-    (product) => product.id === parseInt(route.params.id));
+const router = useRouter();
+// console.log(route);
+// console.log(router);
+const productid = parseInt(route.params.id);
 
+const product = products.find(
+    (product) => product.id === productid);
+
+function showOwner() {
+    router.push({ name: 'owner', params: { id: productid} });
+}
 </script>
 
 <template>
@@ -15,6 +23,7 @@ const product = products.find(
             <h2>{{ product.name }} - {{ product.price }}</h2>
             <p>Year: {{ product.year }}</p>
         </div>
+        <button @click="showOwner">Show Owner</button>
         <RouterView />
     </data>
 

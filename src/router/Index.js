@@ -14,7 +14,7 @@ history: createWebHistory(import.meta.env.BASE_URL),
             component: () => import("../views/Product.vue"),
             children: [
                 {
-                    path: "Owner",
+                    path: "owner",
                     name: "owner",
                     component: () => import("../views/Owner.vue"),
                 },

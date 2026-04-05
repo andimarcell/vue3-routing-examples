@@ -1,11 +1,10 @@
 <script setup>
-import About from './views/About.vue';
-import Home from './views/Home.vue';
+
+import { RouterView } from 'vue-router';
 
 </script>
-
 <template>
-  http://localhost:5173/
-  http://localhost:5173About
-  <About></About>
+  <main>
+    <RouterView />
+  </main>
 </template>

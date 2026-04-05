@@ -9,7 +9,7 @@ import { RouterLink } from 'vue-router';
         <RouterLink active-class="active" to="/">Home</RouterLink>
         <RouterLink active-class="active" to="/about">About</RouterLink>
 
-        http://localhost:3000/product/dinamis
+        <!-- http://localhost:3000/product/dinamis -->
     </div>
 </template>
 

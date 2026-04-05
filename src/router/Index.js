@@ -9,6 +9,11 @@ history: createWebHistory(import.meta.env.BASE_URL),
             component: () => import('../views/Home.vue')
         },
         {
+            path: "/products/:id",
+            name: "products",
+            component: () => import("../views/Product.vue")
+        },
+        {
             path: '/about',
             name: 'about',
             component: () => import('../views/About.vue')

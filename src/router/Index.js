@@ -25,6 +25,10 @@ history: createWebHistory(import.meta.env.BASE_URL),
             name: 'about',
             component: () => import('../views/About.vue')
         },
+        {
+            path: '/:catchAll(.*)',
+            component: () => import('../views/errors/404.vue')
+        }
     ],
 });
 

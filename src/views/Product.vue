@@ -17,7 +17,7 @@ function showOwner() {
 </script>
 
 <template>
-    <data>
+    <data v-if="product">
         <h1>Product</h1>
         <div>
             <h2>{{ product.name }} - {{ product.price }}</h2>
@@ -26,5 +26,5 @@ function showOwner() {
         <button @click="showOwner">Show Owner</button>
         <RouterView />
     </data>
-
+    <div v-else >Product not found</div>
 </template>
